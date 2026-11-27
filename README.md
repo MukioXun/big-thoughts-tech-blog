@@ -7,6 +7,7 @@ A bilingual personal blog about voice interaction, research, and engineering.
 - `index.html` — bilingual home page
 - `full-duplex.html` — Chinese article: “What Is Full Duplex?”
 - `full-duplex-en.html` — English edition
+- `fullduplex-benchmark-heatmap.html` — interactive benchmark coverage snapshot, sourced from fullduplex.ai
 
 Use the language switch in the header to change languages. The selected language is saved in the browser.
 
